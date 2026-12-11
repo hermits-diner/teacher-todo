@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>교사 할 일 목록 내려받기</title>
+<meta name="description" content="교사용 할 일 목록 Windows 프로그램입니다. 수업, 업무, 담임 일을 마감일과 함께 적어 둡니다.">
+<style>
+  :root {
+    --bg: #F5F6F8;
+    --surface: #FFFFFF;
+    --text: #1F2328;
+    --subtle: #6A737D;
+    --accent: #2F5D9B;
+    --accent-dark: #244A7C;
+    --line: #E3E6EA;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "맑은 고딕", "Malgun Gothic", sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 48px;
+  }
+  h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 8px;
+  }
+  .lead {
+    font-size: 18px;
+    color: var(--subtle);
+    margin: 0 0 40px;
+  }
+  .features {
+    display: grid;
+    gap: 12px;
+    margin: 0 0 40px;
+    padding: 0;
+    list-style: none;
+  }
+  .features li {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 20px 22px;
+  }
+  .features h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 4px;
+  }
+  .features p {
+    margin: 0;
+    color: var(--subtle);
+    font-size: 15px;
+  }
+  .download {
+    text-align: center;
+  }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 16px 56px;
+    border-radius: 8px;
+  }
+  .button:hover, .button:focus { background: var(--accent-dark); }
+  .file {
+    margin: 12px 0 0;
+    font-size: 14px;
+    color: var(--subtle);
+  }
+  .note {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--subtle);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>교사 할 일 목록</h1>
+  <p class="lead">수업, 업무, 담임 일을 마감일과 함께 적어 두는 Windows 프로그램입니다.</p>
+
+  <ul class="features">
+    <li>
+      <h2>오늘 할 일, 이번 주 할 일을 나눠 봅니다</h2>
+      <p>마감이 오늘인 일과 이번 주인 일을 따로 볼 수 있습니다. 마감이 지난 일은 빨간 글씨로 나옵니다.</p>
+    </li>
+    <li>
+      <h2>수업, 업무, 담임으로 분류합니다</h2>
+      <p>할 일을 적을 때 분류를 고르고, 한 분류만 따로 볼 수도 있습니다.</p>
+    </li>
+    <li>
+      <h2>껐다 켜도 그대로 남습니다</h2>
+      <p>적은 내용은 이 컴퓨터에 바로 저장됩니다. 끝난 일은 체크해 두었다가 한 번에 지웁니다.</p>
+    </li>
+  </ul>
+
+  <div class="download">
+    <a class="button" href="https://github.com/hermits-diner/teacher-todo/releases/latest/download/TeacherTodo.exe">내려받기</a>
+    <p class="file">TeacherTodo.exe, 약 11MB. 설치하지 않고 파일 하나로 실행합니다.</p>
+    <p class="note">Windows의 PC 보호 창이 뜨면 '추가 정보' → '실행'을 누르세요.</p>
+  </div>
+</main>
+</body>
+</html>
