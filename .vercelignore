@@ -1,0 +1,12 @@
+CLAUDE.md
+AGENTS.md
+로그인.bat
+tools
+todo.py
+build
+dist
+*.spec
+__pycache__
+.env*
+.gitignore
+.vercelignore
